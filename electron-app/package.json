@@ -39,15 +39,21 @@
     "vite": "^5.0.0",
     "wait-on": "^9.0.5"
   },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanselpierre88-ctrl/tljp.git"
+  },
   "build": {
-    "appId": "com.packaging.app",
-    "productName": "Packaging Business",
+    "appId": "com.tljp.erp",
+    "productName": "TLJP ERP",
+    "publish": null,
     "files": [
       "dist/**/*",
       "node_modules/**/*"
     ],
     "directories": {
-      "buildResources": "assets"
+      "buildResources": "assets",
+      "output": "dist/electron"
     },
     "win": {
       "target": [
