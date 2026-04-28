@@ -22,4 +22,4 @@ export default defineConfig(({ command }) => ({
     outDir: path.resolve(__dirname, 'dist/renderer'),
     emptyOutDir: true,
   },
-})
+}))
