@@ -1,0 +1,32 @@
+Packaging Bussiness :
+    Product :
+            - Sales order
+            - Invoice
+            - Payment
+            - Product
+            - Customer
+    Material :
+    Customer :
+    Supplier :
+    Inventory :
+    Sales Order :
+    PPIC :
+    Purchasing :
+    Production Daily :
+    QC :
+    Delivery note :
+    Invoice :
+    Payment :
+    Oprational :
+    AR :
+    AP :
+    General Ledger :
+    Tax :
+    Report :
+    Settings :
+    User control :
+    DB Activity :
+    Dashboard :
+
+
+  

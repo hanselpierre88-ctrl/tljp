@@ -1,0 +1,1 @@
+ALTER TABLE purchase_order ADD COLUMN IF NOT EXISTS actual_qty INTEGER;

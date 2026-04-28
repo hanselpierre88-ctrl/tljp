@@ -1,0 +1,15 @@
+    1. wajib per module produce API , jadi kl di panggil enak
+    2. utk code kita pakai bahasa inggris semua
+    3. Database wajib pake Supabase
+    4. Git utk update Apps atau apk link ke supabase jgchat
+    5. layout CSS/tailwind semua tersentral supaya sama
+    6. show dialog tersentral theme semuanya
+    7. wajib cepet
+    8. gw build di linux utk apps windows
+    9. WAJIB SERVER-SIDE PAGINATION untuk semua module (getAll, search, getAllCodes)
+    10. Table column widths HARUS FIXED (tidak berubah-ubah saat ganti halaman)
+    11. Long text di table harus truncate dengan ellipsis (...)
+    12. Import dialog WAJIB ada tombol Import (jangan auto-import on file select)
+    13. Import WAJIB pakai Toast notification untuk feedback (importing, success, error)
+    14. Import WAJIB pakai batch processing (10 items per batch) dengan duplicate detection
+    15. Import WAJIB skip duplicates berdasarkan primary code (material_code, customer_code, supplier_code, product_code)

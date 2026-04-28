@@ -1,0 +1,1 @@
+ALTER TABLE delivery_note ADD COLUMN IF NOT EXISTS description TEXT DEFAULT '';

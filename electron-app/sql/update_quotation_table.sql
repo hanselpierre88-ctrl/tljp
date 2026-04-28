@@ -1,0 +1,10 @@
+-- Add missing columns to quotation table for full quotation support
+ALTER TABLE quotation
+  ADD COLUMN IF NOT EXISTS quote_date DATE DEFAULT CURRENT_DATE,
+  ADD COLUMN IF NOT EXISTS customer_address TEXT DEFAULT '',
+  ADD COLUMN IF NOT EXISTS attn_to VARCHAR(255) DEFAULT '',
+  ADD COLUMN IF NOT EXISTS contact VARCHAR(255) DEFAULT '',
+  ADD COLUMN IF NOT EXISTS items JSONB DEFAULT '[]'::jsonb,
+  ADD COLUMN IF NOT EXISTS discount_percent DECIMAL(5,2) DEFAULT 0,
+  ADD COLUMN IF NOT EXISTS tax_percent DECIMAL(5,2) DEFAULT 11,
+  ADD COLUMN IF NOT EXISTS remarks JSONB DEFAULT '[]'::jsonb;
